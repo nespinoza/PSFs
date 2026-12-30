@@ -30,7 +30,7 @@ axes[0].text(
 # Bottom image
 axes[1].imshow(PSF, cmap="inferno",
                interpolation = 'none',
-               norm = LogNorm(vmin=1e-7, vmax=1e-3)
+               norm = LogNorm(vmin=1e-7, vmax=1e-3, clip = True)
 )
 
 axes[1].text(

@@ -36,3 +36,19 @@ def hexagonal(size=1024):
     img[vertical_sides & inclined_sides] = 1
 
     return img
+
+def slit(size=1024, a = 100):
+
+    img = np.zeros([size, size])
+
+    if size % 2 == 0:
+
+        center = int( size / 2 )
+
+    else:
+
+        center = int( ( size - 1 ) / 2 )
+
+    img[  center - a : center + a + 1 ] = 1
+
+    return img
