@@ -16,3 +16,7 @@ The main calculation is a simple function coded up in the `utils.py` file. The d
 ## Acknoweldgments
 
 This function was coded up after a discussion with Mairan Teodoro at STScI noted that in Figure 4 of the report the PSF of the hexagon appears rotated. As they correctly pointed out, the PSF spikes should match the sides of the hexagon, not the corners. This is exactly what is shown in the `plot_psf.py` plot.`
+
+## AI usage statement
+
+NE coded an initial version of this script. A quicker and more elegant version of that using only `Numpy` was suggested by ChatGPT's online chatbot using the GPT-6.3 Astra model. That is the version that is implemented here in `utils.py`.
