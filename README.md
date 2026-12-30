@@ -21,7 +21,7 @@ This function was coded up after a discussion with Mairan Teodoro at STScI noted
 
 Oh, why the diffraction spikes should be perpendicular to the edges? The 1D intuition is that a constant function's Fourier Transform is the Dirac Delta's at 0. Changing that constant "draws" a line perpendicular to the constant function in the Fourier domain. In 2D, a very similar thing happens. 
 
-The easiest way to see this is to imagine an exit pupil that is simply a slit of width `a`. The Transform is constant along the direction of the slit, and has a finite width in the direction perpendicular to it. The Fresnel-Kirchhoff diffraction integral gives in that case a delta function multiplied by a sinc (and constants), which is perpendicular to the slit direction. This is the slit pupil coded up in `exit_pupil.py`.
+The easiest way to see this is to imagine an exit pupil that is simply a slit of width `a`. The Transform is constant along the direction of the slit, and has a finite width in the direction perpendicular to it, which is multiplied by a sinc function. This behavior can be seen in the slit pupil coded up in `exit_pupil.py`.
 
 ## AI usage statement
 
