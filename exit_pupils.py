@@ -37,7 +37,7 @@ def hexagonal(size=1024):
 
     return img
 
-def slit(size=1024, a = 100):
+def slit(size=1024, a = 10):
 
     img = np.zeros([size, size])
 
